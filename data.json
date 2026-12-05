@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": "2026-11-15T08:00:46.824Z",
+  "diperbarui": "2026-12-05T02:24:08.138Z",
   "kopi": [
     {
       "id": "gayo-aceh-01",
@@ -490,6 +490,32 @@
       "seduhan": [],
       "createdAt": 1794729646349,
       "updatedAt": 1794729646349
+    },
+    {
+      "id": "mx9sh1v3pl0ld",
+      "nama": "Mekarwangi Tadasih",
+      "negara": "Indonesia",
+      "origin": "Mekarwangi Village, West Java",
+      "farm": "Mekarwangi Village",
+      "producer": "",
+      "variety": [
+        "Lini-S",
+        "Sigararutang"
+      ],
+      "process": "Anaerobic natural",
+      "altitude": "",
+      "roaster": "Tadasih",
+      "roastDate": "",
+      "notes": [
+        "Orange",
+        "tropical fruit",
+        "Grape",
+        "Milk chocolate"
+      ],
+      "catatan": "",
+      "seduhan": [],
+      "createdAt": 1796437447600,
+      "updatedAt": 1796437447600
     }
   ]
 }
