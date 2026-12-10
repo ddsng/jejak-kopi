@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": "2026-12-10T08:17:54.672Z",
+  "diperbarui": "2026-12-10T08:18:36.403Z",
   "kopi": [
     {
       "id": "gayo-aceh-01",
@@ -563,10 +563,10 @@
         "citrus",
         "chocolate"
       ],
-      "catatan": "",
+      "catatan": "roastingnya kurang mantep",
       "seduhan": [],
       "createdAt": 1796890673685,
-      "updatedAt": 1796890673685
+      "updatedAt": 1796890716023
     }
   ]
 }
