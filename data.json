@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": "2026-12-10T08:13:32.299Z",
+  "diperbarui": "2026-12-10T08:17:54.672Z",
   "kopi": [
     {
       "id": "gayo-aceh-01",
@@ -543,6 +543,30 @@
       "seduhan": [],
       "createdAt": 1796890411792,
       "updatedAt": 1796890411793
+    },
+    {
+      "id": "mxhab9cknficz",
+      "nama": "Bener Meriah Strawberry",
+      "negara": "Indonesia",
+      "origin": "Bener Meriah, Aceh",
+      "farm": "",
+      "producer": "Khairi Andiko",
+      "variety": [
+        "Mix"
+      ],
+      "process": "Infused Strawberry",
+      "altitude": "1600",
+      "roaster": "Flo Coffee Roastery",
+      "roastDate": "",
+      "notes": [
+        "strawberry",
+        "citrus",
+        "chocolate"
+      ],
+      "catatan": "",
+      "seduhan": [],
+      "createdAt": 1796890673685,
+      "updatedAt": 1796890673685
     }
   ]
 }
