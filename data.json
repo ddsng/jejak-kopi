@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": "2026-12-05T02:24:08.138Z",
+  "diperbarui": "2026-12-10T08:13:32.299Z",
   "kopi": [
     {
       "id": "gayo-aceh-01",
@@ -516,6 +516,33 @@
       "seduhan": [],
       "createdAt": 1796437447600,
       "updatedAt": 1796437447600
+    },
+    {
+      "id": "mxha5n9sjp0am",
+      "nama": "Jagong Jeget Reposo",
+      "negara": "Indonesia",
+      "origin": "Pantan Musara, Gayo, Aceh",
+      "farm": "Bunge Lungi Coffee Estate",
+      "producer": "Hendra Maulizar",
+      "variety": [
+        "P88",
+        "Ateng",
+        "Abbysinia"
+      ],
+      "process": "Reposo Natural",
+      "altitude": "",
+      "roaster": "Two Hands Full",
+      "roastDate": "",
+      "notes": [
+        "Grape",
+        "dark berries",
+        "Plum",
+        "honey"
+      ],
+      "catatan": "",
+      "seduhan": [],
+      "createdAt": 1796890411792,
+      "updatedAt": 1796890411793
     }
   ]
 }
