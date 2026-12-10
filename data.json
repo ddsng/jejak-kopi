@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": "2026-12-10T08:18:36.403Z",
+  "diperbarui": "2026-12-10T08:21:11.360Z",
   "kopi": [
     {
       "id": "gayo-aceh-01",
@@ -567,6 +567,31 @@
       "seduhan": [],
       "createdAt": 1796890673685,
       "updatedAt": 1796890716023
+    },
+    {
+      "id": "mxhafhhuqqz0x",
+      "nama": "Ngawi Jogorogo",
+      "negara": "Indonesia",
+      "origin": "Ngawi, East Java",
+      "farm": "",
+      "producer": "Selusar",
+      "variety": [
+        "mix"
+      ],
+      "process": "Natural Wine",
+      "altitude": "",
+      "roaster": "Berinteraksi",
+      "roastDate": "",
+      "notes": [
+        "Mango",
+        "Orange",
+        "Tropical fruit",
+        "Honey"
+      ],
+      "catatan": "",
+      "seduhan": [],
+      "createdAt": 1796890870867,
+      "updatedAt": 1796890870867
     }
   ]
 }
