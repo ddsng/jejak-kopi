@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "diperbarui": "2026-12-10T08:21:11.360Z",
+  "diperbarui": "2026-12-10T08:25:58.700Z",
   "kopi": [
     {
       "id": "gayo-aceh-01",
@@ -592,6 +592,30 @@
       "seduhan": [],
       "createdAt": 1796890870867,
       "updatedAt": 1796890870867
+    },
+    {
+      "id": "mxhaln9au8l90",
+      "nama": "Kamojang Tsani #7",
+      "negara": "Indonesia",
+      "origin": "Kamojang, West Java",
+      "farm": "",
+      "producer": "Tsani",
+      "variety": [
+        "Mix"
+      ],
+      "process": "Natural Slow Drying",
+      "altitude": "",
+      "roaster": "Tadasih",
+      "roastDate": "",
+      "notes": [
+        "californian apple",
+        "ripe peach",
+        "honey"
+      ],
+      "catatan": "",
+      "seduhan": [],
+      "createdAt": 1796891158270,
+      "updatedAt": 1796891158270
     }
   ]
 }
